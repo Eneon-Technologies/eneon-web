@@ -609,6 +609,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); box-sh
 .prose h2 { font-size: 24px; margin: 44px 0 12px; }
 .prose h2:first-child { margin-top: 0; }
 .prose p { font-size: 17px; color: var(--ink-2); }
+.prose p + p { margin-top: 14px; }
 .prose a { color: var(--primary); }
 
 .not-found { position: relative; overflow: hidden; min-height: 72vh; display: flex; align-items: center; padding: 96px 0; }
@@ -836,3 +837,6 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); box-sh
   .spotlight-features { grid-template-columns: 1fr; margin-top: 32px; padding-top: 28px; gap: 22px; }
   .spotlight-copy .button-row .button { width: 100%; justify-content: center; }
 }
+
+/* Footer legal links (terms, refund policy, privacy) */
+.footer-legal { display: flex; flex-wrap: wrap; gap: 8px 22px; }

@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "Refund Policy — Eneon Technologies",
+    "description": "How cancellations and refunds work for Eneon Technologies engineering services, hardware and software, including payments made through Paystack."
+  },
+  "hero": {
+    "eyebrow": "Legal",
+    "title": "Refund *policy.*",
+    "lede": "How cancellations and refunds work for our services, hardware and software. Last updated 2 December 2026."
+  },
+  "sections": [
+    {
+      "heading": "1. Overview",
+      "text": "This policy applies to payments made to Eneon Technologies, whether online through Paystack (including payment links and invoices) or by bank transfer. We want every customer to be treated fairly; if something is not right, contact us and we will work with you to put it right.\n\nNothing in this policy limits your rights under Nigerian consumer protection law, including the Federal Competition and Consumer Protection Act 2018."
+    },
+    {
+      "heading": "2. Engineering services and custom projects",
+      "text": "Before work begins: if you cancel before we have started work or bought anything for your project, we refund everything you have paid.\n\nAfter work begins: if you cancel after work has started, we refund the amount you have paid minus the value of work already completed and the cost of any components, materials or third-party services bought specifically for your project. We will send you a written breakdown, and you will receive the completed work and the items paid for.\n\nCompleted milestones that you have accepted are not refundable. If we cannot deliver what was agreed in the quotation, we refund the part of the payment that covers what was not delivered."
+    },
+    {
+      "heading": "3. Hardware products and components",
+      "text": "Faulty or damaged items: tell us within 14 days of delivery if an item arrives damaged, is not what you ordered, or develops a fault in normal use. We will repair it, replace it, or refund it, and we pay the return delivery cost for faulty items.\n\nChange of mind: standard (not custom-made) items can be returned within 7 days of delivery if they are unused and in their original packaging; you pay the return delivery cost, and we refund the item price once we receive it in its original condition.\n\nCustom-built or made-to-order hardware and prototypes cannot be returned for a change of mind, but are covered for faults as described above."
+    },
+    {
+      "heading": "4. Software and subscriptions (including Eneon Tunnels)",
+      "text": "Free plans involve no payment. For paid plans, where offered, you can cancel at any time and your plan stays active until the end of the period already paid for; we do not refund partly used billing periods.\n\nWe refund a subscription payment in full if you were charged in error, charged twice, or if the service was unavailable for a substantial part of the billing period because of a fault on our side. Please request this within 14 days of the charge."
+    },
+    {
+      "heading": "5. Payments made in error",
+      "text": "Duplicate payments, overpayments and payments of the wrong amount are refunded in full once we have confirmed them."
+    },
+    {
+      "heading": "6. How to request a refund",
+      "text": "Email hello@eneontechnologies.com with your name, the date and amount of the payment, the payment or Paystack reference (shown on your receipt), and the reason for your request. For hardware, please include photos of any damage or fault.\n\nWe reply within 3 business days and let you know whether the refund is approved, or what else we need."
+    },
+    {
+      "heading": "7. How refunds are paid",
+      "text": "Approved refunds are processed within 7 business days. Payments made through Paystack are refunded to the original payment method (for example the same card or account); depending on your bank, the money can take up to 10 further business days to appear. Payments made by bank transfer are refunded to the account they came from. Refunds are made in the currency of the original payment.\n\nIf you have a problem with a payment, please contact us before raising a dispute or chargeback with your bank — it is usually the quickest way to resolve it."
+    },
+    {
+      "heading": "8. Contact",
+      "text": "Eneon Technologies, Enugu, Nigeria.\nEmail: hello@eneontechnologies.com\nPhone and WhatsApp: +234 703 991 3826"
+    }
+  ]
+}

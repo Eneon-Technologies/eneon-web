@@ -198,7 +198,8 @@ export function pageOf(path, notFound) {
   const parts = path.split('/').filter(Boolean);
   if (!parts.length) return { page: 'home', item: '' };
   if (parts[0] === 'projects' && parts[1]) return { page: 'project', item: parts[1] };
-  if (['about', 'services', 'projects', 'products', 'contact', 'privacy'].includes(parts[0]) && parts.length === 1) return { page: parts[0], item: '' };
+  if (parts[0] === 'refund-policy' && parts.length === 1) return { page: 'refunds', item: '' };
+  if (['about', 'services', 'projects', 'products', 'contact', 'privacy', 'terms'].includes(parts[0]) && parts.length === 1) return { page: parts[0], item: '' };
   return { page: 'other', item: '' };
 }
 

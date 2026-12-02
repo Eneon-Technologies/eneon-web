@@ -303,7 +303,7 @@ collections:
   # ── Pages ───────────────────────────────────────────────────────────────────────────────────
   - name: pages
     label: Pages
-    description: 'Text on the home, about, services, projects, products, contact and privacy pages.'
+    description: 'Text on the home, about, services, projects, products, contact, privacy, terms and refund policy pages.'
     files:
       - label: Home page
         name: home
@@ -533,6 +533,36 @@ collections:
             widget: list
             summary: '{{heading}}'
             hint: 'Keep this accurate to how the site and enquiry form actually handle information.'
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Text, name: text, widget: text, hint: 'Leave a blank line between paragraphs. Email and web addresses become links automatically.' }
+
+      - label: Terms of use page
+        name: terms
+        file: content/pages/terms.json
+        description: 'Shown at /terms/ and linked in every page footer. Update the "Last updated" date in the introduction when you change it.'
+        fields:
+          - *seo
+          - *hero
+          - label: Sections
+            name: sections
+            widget: list
+            summary: '{{heading}}'
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Text, name: text, widget: text, hint: 'Leave a blank line between paragraphs. Email and web addresses become links automatically.' }
+
+      - label: Refund policy page
+        name: refunds
+        file: content/pages/refunds.json
+        description: 'Shown at /refund-policy/ and linked in every page footer. Update the "Last updated" date in the introduction when you change it.'
+        fields:
+          - *seo
+          - *hero
+          - label: Sections
+            name: sections
+            widget: list
+            summary: '{{heading}}'
             fields:
               - { label: Heading, name: heading, widget: string }
               - { label: Text, name: text, widget: text, hint: 'Leave a blank line between paragraphs. Email and web addresses become links automatically.' }

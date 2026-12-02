@@ -34,7 +34,7 @@ const slugify = text => String(text || '').toLowerCase().normalize('NFKD').repla
 const plain = text => String(text || '').replace(/\*/g, '').replace(/\s*\n\s*/g, ' ').trim();
 
 const site = await readJSON('content/settings.json');
-const pages = Object.fromEntries(await Promise.all(['home', 'about', 'services', 'projects', 'products', 'contact', 'privacy'].map(async name => [name, await readJSON(`content/pages/${name}.json`)])));
+const pages = Object.fromEntries(await Promise.all(['home', 'about', 'services', 'projects', 'products', 'contact', 'privacy', 'terms', 'refunds'].map(async name => [name, await readJSON(`content/pages/${name}.json`)])));
 const services = await readCollection('content/services');
 const isExternal = url => /^https?:\/\//i.test(String(url || ''));
 const products = (await readCollection('content/products')).map(product => {
@@ -145,6 +145,8 @@ const routes = [
   { page: 'products', directory: 'products', path: '/products/', seo: pages.products.seo },
   { page: 'contact', directory: 'contact', path: '/contact/', seo: pages.contact.seo },
   { page: 'privacy', directory: 'privacy', path: '/privacy/', seo: pages.privacy.seo },
+  { page: 'terms', directory: 'terms', path: '/terms/', seo: pages.terms.seo },
+  { page: 'refunds', directory: 'refund-policy', path: '/refund-policy/', seo: pages.refunds.seo },
   { page: '404', file: '404.html', path: null, seo: NOT_FOUND_SEO }
 ];
 

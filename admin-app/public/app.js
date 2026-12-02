@@ -121,7 +121,7 @@
     if (collection.name === 'projects') return `${site}/projects/${slugify(data.slug || data.name || id)}/`;
     if (collection.name === 'services') return `${site}/services/#${data.anchor || id}`;
     if (collection.name === 'products') return `${site}/products/`;
-    if (collection.name === 'pages') return id === 'home' ? `${site}/` : `${site}/${id}/`;
+    if (collection.name === 'pages') return id === 'home' ? `${site}/` : `${site}/${id === 'refunds' ? 'refund-policy' : id}/`;
     if (collection.name === 'settings') return `${site}/contact/`;
     return site;
   }
@@ -653,7 +653,7 @@
 
   // ---------------------------------------------------------------- analytics (owners)
   const RANGE_LABELS = { today: 'Today', '7d': '7 days', '30d': '30 days', '90d': '90 days', '12m': '12 months' };
-  const PAGE_LABELS = { home: 'Home', about: 'About', services: 'Services', projects: 'Projects list', project: 'Project case studies', products: 'Products', contact: 'Contact', privacy: 'Privacy', other: 'Other', '404': 'Not found' };
+  const PAGE_LABELS = { home: 'Home', about: 'About', services: 'Services', projects: 'Projects list', project: 'Project case studies', products: 'Products', contact: 'Contact', privacy: 'Privacy', terms: 'Terms of use', refunds: 'Refund policy', other: 'Other', '404': 'Not found' };
   const ACTIONS = [
     ['whatsapp', 'WhatsApp taps'], ['call', 'Phone taps'], ['email', 'Email taps'], ['enquiry', 'Enquiry form sent'],
     ['contact_click', 'Clicks to Contact'], ['media_open', 'Photos & videos opened'], ['video_play', 'Videos played'], ['outbound', 'Links to other sites']

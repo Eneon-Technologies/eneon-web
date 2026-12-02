@@ -43,7 +43,7 @@
   {{#if site.analytics_url}}
   <meta name="eneon-analytics" content="{{ site.analytics_url }}" data-path="{{ route.path }}">
   {{/if}}
-  <link rel="stylesheet" href="/css/style.6a5f1954.css">
+  <link rel="stylesheet" href="/css/style.fe1ad3cd.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -744,6 +744,40 @@
     </div>
     <!-- /page-privacy -->
 
+    <!-- ═══════════════════ TERMS OF USE ═══════════════════ -->
+    <div class="page" id="page-terms">
+      <section class="page-hero compact-hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container narrow reveal"><p class="eyebrow">{{ pages.terms.hero.eyebrow }}</p><h1>{{ md pages.terms.hero.title }}</h1><p class="lede">{{ pages.terms.hero.lede }}</p></div>
+      </section>
+      <section class="section section-tight">
+        <article class="container prose reveal">
+          {{#each pages.terms.sections}}
+          <h2>{{ heading }}</h2>
+          {{ paras text }}
+          {{/each}}
+        </article>
+      </section>
+    </div>
+    <!-- /page-terms -->
+
+    <!-- ═══════════════════ REFUND POLICY ═══════════════════ -->
+    <div class="page" id="page-refunds">
+      <section class="page-hero compact-hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container narrow reveal"><p class="eyebrow">{{ pages.refunds.hero.eyebrow }}</p><h1>{{ md pages.refunds.hero.title }}</h1><p class="lede">{{ pages.refunds.hero.lede }}</p></div>
+      </section>
+      <section class="section section-tight">
+        <article class="container prose reveal">
+          {{#each pages.refunds.sections}}
+          <h2>{{ heading }}</h2>
+          {{ paras text }}
+          {{/each}}
+        </article>
+      </section>
+    </div>
+    <!-- /page-refunds -->
+
     <!-- ═══════════════════ PAGE NOT FOUND ═══════════════════ -->
     <div class="page" id="page-404">
       <section class="not-found">
@@ -792,7 +826,7 @@
       <section><h2>Capabilities</h2><ul class="footer-links">{{#each footerCapabilities}}<li><a href="/services/#{{ anchor }}">{{ footer.label }}</a></li>{{/each}}</ul></section>
       <section><h2>Get started</h2><ul class="footer-links"><li><a href="/contact/">Start an enquiry</a></li>{{#each footerGetStarted}}<li><a href="/services/#{{ anchor }}">{{ footer.label }}</a></li>{{/each}}</ul></section>
     </div>
-    <div class="container footer-bottom"><p>© <span data-current-year>{{ year }}</span> Eneon Technologies. All rights reserved.</p><a href="/privacy/">Privacy</a></div>
+    <div class="container footer-bottom"><p>© <span data-current-year>{{ year }}</span> Eneon Technologies. All rights reserved.</p><nav class="footer-legal" aria-label="Legal"><a href="/terms/">Terms of use</a><a href="/refund-policy/">Refund policy</a><a href="/privacy/">Privacy</a></nav></div>
   </footer>
   {{#if site.whatsapp_number}}
   <a class="wa-float" href="{{ wa site.whatsapp_number site.whatsapp_message }}" target="_blank" rel="noopener" aria-label="Chat with Eneon Technologies on WhatsApp">

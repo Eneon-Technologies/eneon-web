@@ -1,0 +1,61 @@
+{
+  "seo": {
+    "title": "Terms of Use — Eneon Technologies",
+    "description": "The terms that apply when you use the Eneon Technologies website, request a quote, pay for engineering services or use our products, including Eneon Tunnels."
+  },
+  "hero": {
+    "eyebrow": "Legal",
+    "title": "Terms of *use.*",
+    "lede": "The terms that apply to our website, services, products and payments. Last updated 2 December 2026."
+  },
+  "sections": [
+    {
+      "heading": "1. About these terms",
+      "text": "These terms apply when you use this website, contact us, request a quotation, make a payment, or use a product or service provided by Eneon Technologies (\"Eneon\", \"we\", \"us\"), an engineering company based in Enugu, Nigeria.\n\nBy using the website or our services, you agree to these terms. If you are acting for a company or organisation, you confirm that you are authorised to accept them on its behalf. A written quotation, proposal or agreement for a specific project may add to these terms; where it differs from them, it takes precedence for that project."
+    },
+    {
+      "heading": "2. Our services and products",
+      "text": "We provide engineering services — hardware and electronics development, PCB design, embedded systems and firmware, IoT solutions, software development, AI and machine learning, prototype development and technical consultancy — and our own products, including Eneon Tunnels (https://tunnels.eneontechnologies.com).\n\nDescriptions on this website are general information. The exact scope, deliverables, timeline and price of any engineering work are set out in the quotation or proposal we send you."
+    },
+    {
+      "heading": "3. Quotations, prices and payment",
+      "text": "Prices are quoted in Nigerian naira (NGN) unless the quotation says otherwise. A quotation is valid for 30 days from the date on it unless it states another period.\n\nFor project work we usually ask for a deposit before work begins, with the balance due at the milestones or on the dates shown on the quotation or invoice. Work may be paused while a payment is overdue.\n\nOnline payments are processed securely by Paystack (cards, bank transfer, USSD and other methods Paystack offers). We do not see or store your full card details. You may also pay by direct bank transfer to the account shown on your invoice. A payment is confirmed once we receive it, and we send a receipt or invoice for every payment."
+    },
+    {
+      "heading": "4. Delivery",
+      "text": "Timelines in a quotation are our best estimate and depend on timely information, feedback, approvals and payments from you, and on the availability of components from suppliers. We will tell you promptly about anything likely to cause a delay.\n\nSoftware and digital deliverables are delivered electronically. Hardware is handed over in Enugu or shipped to the address you give us; unless agreed otherwise, shipping costs are paid by the customer and are shown before payment. Prototypes are supplied for development, testing and demonstration, and are not certified for safety-critical or regulated use unless this is expressly agreed in writing."
+    },
+    {
+      "heading": "5. Online services (Eneon Tunnels)",
+      "text": "If you create an account for one of our online services, you are responsible for keeping your login details secure and for everything done through your account. You may only connect devices and systems that you own or are authorised to access, and you must not use the service for anything unlawful, to gain unauthorised access to other systems, or to disrupt the service for others.\n\nWe work to keep our services available and secure, but they are provided \"as is\" and may occasionally be interrupted for maintenance or reasons outside our control. We may suspend or close an account that breaks these terms. Free plans may change; we will give reasonable notice of significant changes. Paid plans, where offered, are billed in advance for each billing period and can be cancelled at any time, as described in our Refund Policy."
+    },
+    {
+      "heading": "6. Intellectual property",
+      "text": "The content of this website, our brand, our products and our software belong to Eneon Technologies.\n\nFor custom engineering work, ownership of the deliverables made specifically for you passes to you once the project has been paid for in full, unless the quotation or agreement says otherwise. We keep ownership of our pre-existing tools, libraries, designs and know-how, and grant you the right to use any of them that are built into your deliverables. We may mention the project in our portfolio unless you ask us to keep it confidential."
+    },
+    {
+      "heading": "7. Warranties and liability",
+      "text": "We carry out our work with reasonable skill and care. Faults in hardware we supply are handled as described in our Refund Policy.\n\nTo the extent permitted by law, we are not liable for indirect or consequential losses (such as lost profits or data), or for losses caused by misuse, unauthorised modification, or use outside the purpose agreed. Our total liability for any claim relating to a service or product is limited to the amount you paid for that service or product. Nothing in these terms limits any rights you have under Nigerian consumer protection law."
+    },
+    {
+      "heading": "8. Cancellations and refunds",
+      "text": "Cancellations and refunds are covered by our Refund Policy: https://eneontechnologies.com/refund-policy/"
+    },
+    {
+      "heading": "9. Privacy",
+      "text": "How we handle personal information is explained in our Privacy Notice: https://eneontechnologies.com/privacy/"
+    },
+    {
+      "heading": "10. Changes to these terms",
+      "text": "We may update these terms from time to time. The date at the top of this page shows when they last changed. Changes do not affect quotations already accepted or payments already made."
+    },
+    {
+      "heading": "11. Governing law",
+      "text": "These terms are governed by the laws of the Federal Republic of Nigeria. If a disagreement arises, please contact us first so that we can try to resolve it together; if it cannot be resolved, it will be settled by the courts of Nigeria."
+    },
+    {
+      "heading": "12. Contact",
+      "text": "Eneon Technologies, Enugu, Nigeria.\nEmail: hello@eneontechnologies.com\nPhone and WhatsApp: +234 703 991 3826"
+    }
+  ]
+}
