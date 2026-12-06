@@ -297,6 +297,20 @@ collections:
           - { label: 'Photo or video', name: media, widget: file }
           - { label: Caption, name: caption, widget: string, required: false }
           - { label: 'Description (for screen readers)', name: alt, widget: string, required: false }
+      - label: 'Pricing plans'
+        name: plans
+        widget: list
+        required: false
+        summary: '{{name}} — {{price}}'
+        label_singular: plan
+        hint: 'Featured only. Shown as a Pricing section in the spotlight. Leave empty to hide it.'
+        fields:
+          - { label: 'Plan name', name: name, widget: string, hint: 'e.g. Free, Pro' }
+          - { label: Price, name: price, widget: string, hint: 'As it should appear, e.g. ₦0 or ₦2,500' }
+          - { label: Period, name: period, widget: string, required: false, hint: 'e.g. per device / month. Empty for one-off or free.' }
+          - { label: Description, name: description, widget: string, required: false }
+          - { label: "What's included", name: items, widget: list, required: false, label_singular: item, field: { label: Item, name: item, widget: string } }
+      - { label: 'Pricing note', name: pricing_note, widget: text, required: false, hint: 'Featured only. Shown under the plans, e.g. how to get more devices.' }
       - { label: 'Second button text', name: signup_text, widget: string, required: false, hint: 'Featured only, e.g. "Create a free account".' }
       - { label: 'Second button link', name: signup_url, widget: string, required: false }
 

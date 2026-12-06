@@ -72,5 +72,20 @@
   "link_text": "Visit Eneon Tunnels",
   "link_url": "https://tunnels.eneontechnologies.com",
   "signup_url": "https://tunnels.eneontechnologies.com/_eneon/#/signup",
-  "signup_text": "Create a free account"
+  "signup_text": "Create a free account",
+  "plans": [
+    {
+      "name": "Free",
+      "price": "₦0",
+      "period": "",
+      "description": "Everything you need for up to 5 devices.",
+      "items": [
+        "Up to 5 devices",
+        "Web apps, browser terminal and serial console",
+        "Share links and team sharing",
+        "Any TCP port with eneon connect"
+      ]
+    }
+  ],
+  "pricing_note": "Need more than 5 devices? Paid plans for additional devices are coming soon. Contact hello@eneontechnologies.com in the meantime."
 }

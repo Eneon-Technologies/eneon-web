@@ -840,3 +840,18 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); box-sh
 
 /* Footer legal links (terms, refund policy, privacy) */
 .footer-legal { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+
+/* Product pricing (inside the featured spotlight) */
+.spotlight-pricing { margin-top: 44px; padding-top: 36px; border-top: 1px solid var(--line); }
+.pricing-title { font-size: 22px; margin-bottom: 18px; }
+.plan-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.plan { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
+.plan-name { font: 600 12px var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+.plan-price { font: 800 34px/1.1 var(--font-display); letter-spacing: -0.02em; }
+.plan-price span { margin-left: 6px; font: 500 14px var(--font-body); color: var(--ink-3); letter-spacing: 0; }
+.plan-desc { margin-top: 8px; font-size: 15px; color: var(--ink-2); }
+.plan ul { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 9px; }
+.plan li { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; color: var(--ink-2); }
+.plan li .i { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--success); }
+.spotlight-pricing > p { margin-top: 16px; font-size: 15px; color: var(--ink-2); }
+.spotlight-pricing > p a { color: var(--primary); }

@@ -43,7 +43,7 @@
   {{#if site.analytics_url}}
   <meta name="eneon-analytics" content="{{ site.analytics_url }}" data-path="{{ route.path }}">
   {{/if}}
-  <link rel="stylesheet" href="/css/style.fe1ad3cd.css">
+  <link rel="stylesheet" href="/css/style.3f4d83ec.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -601,6 +601,28 @@
               <li class="reveal"{{ delay 70 3 }}><span class="icon-tile">{{ icon icon }}</span><div><h3>{{ title }}</h3><p>{{ text }}</p></div></li>
               {{/each}}
             </ul>
+            {{/if}}
+            {{#if plans}}
+            <div class="spotlight-pricing" id="{{ slug }}-pricing">
+              <h3 class="pricing-title">Pricing</h3>
+              <div class="plan-grid">
+                {{#each plans}}
+                <div class="plan reveal"{{ delay 80 3 }}>
+                  <p class="plan-name">{{ name }}</p>
+                  <p class="plan-price">{{ price }}{{#if period}}<span>{{ period }}</span>{{/if}}</p>
+                  {{#if description}}
+                  <p class="plan-desc">{{ description }}</p>
+                  {{/if}}
+                  {{#if items}}
+                  <ul>{{#each items}}<li>{{ icon "check" }}{{ . }}</li>{{/each}}</ul>
+                  {{/if}}
+                </div>
+                {{/each}}
+              </div>
+              {{#if pricing_note}}
+              {{ paras pricing_note }}
+              {{/if}}
+            </div>
             {{/if}}
           </article>
           {{/each}}

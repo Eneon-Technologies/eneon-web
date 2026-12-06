@@ -22,6 +22,10 @@
       "text": "Online payments are processed by Paystack, a licensed payment processor. Paystack collects your card or bank details directly; we do not see or store your full card number. We receive your name, email address, the amount, the date and a payment reference, which we use to confirm the payment, issue receipts, process refunds and keep the financial records the law requires. Paystack's own privacy policy applies to the details it collects: https://paystack.com/privacy"
     },
     {
+      "heading": "Children",
+      "text": "Our website, products and online services are intended for adults (18 and over) and businesses. We do not knowingly collect information from children; if you believe a child has given us personal information, contact us and we will delete it."
+    },
+    {
       "heading": "Contact",
       "text": "For privacy questions or to ask us to delete information you have shared, email privacy@eneontechnologies.com."
     }
