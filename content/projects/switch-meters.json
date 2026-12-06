@@ -1,0 +1,158 @@
+{
+  "name": "Switch M3TERS",
+  "title": "Switch *M3TERS*",
+  "published": true,
+  "order": 0,
+  "slug": "switch-meters",
+  "client": "Switch Electric",
+  "categories": [
+    "iot",
+    "software"
+  ],
+  "summary": "The smart-meter platform we built for Switch Electric: live monitoring of LoRaWAN prepaid meters, gateway and over-the-air firmware management, customer and energy-provider portals, and a developer API with payments through Paystack.",
+  "lede": "Eneon Technologies designed and built Switch M3TERS, the platform Switch Electric uses to run its smart electricity meters. Meters report over a private LoRaWAN network; the platform turns their readings into live dashboards, prepaid control, analytics and an API for customers and developers.",
+  "tags": [
+    "Smart metering",
+    "LoRaWAN",
+    "Prepaid energy",
+    "Web platform",
+    "Developer API"
+  ],
+  "details": [
+    {
+      "label": "Live at",
+      "value": "meters.whynotswitch.com"
+    },
+    {
+      "label": "Platform",
+      "value": "Admin dashboard · Customer & provider portals · REST API"
+    },
+    {
+      "label": "Stack",
+      "value": "Node.js · React · Go · MongoDB"
+    },
+    {
+      "label": "Connectivity",
+      "value": "LoRaWAN · ChirpStack · MQTT"
+    },
+    {
+      "label": "Our role",
+      "value": "Architecture · Backend · Web apps · Gateway agent"
+    }
+  ],
+  "thumbnail": {
+    "image": "/images/projects/switch-meters/public-site.webp",
+    "alt": "The Switch M3TERS public site: Know exactly where your power goes, with a live meter card showing 1.84 kW"
+  },
+  "gallery_layout": "landscape",
+  "gallery": [
+    {
+      "media": "/images/projects/switch-meters/public-site.webp",
+      "caption": "The public site, where Switch Electric customers sign up and follow their meters",
+      "alt": "The Switch M3TERS landing page with a live example meter showing power, voltage, current and daily usage"
+    },
+    {
+      "media": "/images/projects/switch-meters/overview.webp",
+      "caption": "Operations overview: gateways, meters, energy and telemetry at a glance",
+      "alt": "The admin overview with gateway and meter counts, energy today, telemetry activity and an online/offline chart"
+    },
+    {
+      "media": "/images/projects/switch-meters/meter-live.webp",
+      "caption": "A meter's live readings, per phase",
+      "alt": "A meter detail page showing live power, relay state, signal strength and per-phase voltage, current and power"
+    },
+    {
+      "media": "/images/projects/switch-meters/analytics.webp",
+      "caption": "Analytics: consumption, demand and a breakdown per meter",
+      "alt": "The analytics page with energy imported, average and peak demand, a daily consumption chart and a breakdown by meter"
+    },
+    {
+      "media": "/images/projects/switch-meters/firmware-updates.webp",
+      "caption": "Firmware updates over the air, confirmed by each meter",
+      "alt": "A completed firmware update campaign showing two meters moved from version 1.0.4 to 1.0.5 through a gateway"
+    },
+    {
+      "media": "/images/projects/switch-meters/api-docs.webp",
+      "caption": "The developer API and its documentation",
+      "alt": "The Switch M3TERS API documentation page"
+    },
+    {
+      "media": "/images/projects/switch-meters/mobile.webp",
+      "caption": "Every screen works on a phone",
+      "alt": "The meters list on a phone, with search, filters and online status"
+    }
+  ],
+  "overview": {
+    "eyebrow": "The project",
+    "title": "Smart meters you can *see and control*",
+    "paragraphs": [
+      "Switch Electric installs smart electricity meters in homes, estates and businesses. Each meter measures its supply many times a second and reports over a private LoRaWAN network, but those readings are only useful if the right people can see them and act on them.",
+      "We built Switch M3TERS to do that: one platform where Switch's team registers gateways and meters and watches the whole network live, energy providers run prepaid accounts and tariffs for their consumers, and customers follow their own usage from any phone.",
+      "Every reading is checked on the way in, only from registered meters and only through their own gateway, and the platform sends signed commands and firmware updates back out to the meters over the air."
+    ]
+  },
+  "features": [
+    {
+      "icon": "gauge",
+      "title": "Live monitoring",
+      "text": "Voltage, current, power, power factor and frequency per phase, streamed live, with history from an hour to thirty days."
+    },
+    {
+      "icon": "signal",
+      "title": "LoRaWAN gateways",
+      "text": "A Go agent on each gateway forwards meter data from ChirpStack, buffers it when offline and updates itself with signed releases."
+    },
+    {
+      "icon": "adapt",
+      "title": "Prepaid control",
+      "text": "Energy providers manage consumers, tariffs and top-ups; credit is sent to the meter and enforced by the meter itself, even offline."
+    },
+    {
+      "icon": "cpu",
+      "title": "Firmware over the air",
+      "text": "Upload signed firmware, choose the meters and roll it out through each gateway; meters confirm the new version themselves."
+    },
+    {
+      "icon": "trend",
+      "title": "Analytics and reports",
+      "text": "Consumption, demand, power quality and network reliability, with PDF and CSV reports for staff and customers."
+    },
+    {
+      "icon": "code",
+      "title": "Developer API and billing",
+      "text": "A documented REST API with keys, rate limits and usage metering, and paid API plans through Paystack."
+    }
+  ],
+  "process": {
+    "eyebrow": "How it works",
+    "title": "From the meter to the *dashboard*",
+    "steps": [
+      {
+        "title": "Measure",
+        "text": "Switch meters measure each phase and report over a private LoRaWAN network."
+      },
+      {
+        "title": "Collect",
+        "text": "Gateways pass the readings through ChirpStack to the Switch M3TERS agent, which filters and buffers them."
+      },
+      {
+        "title": "Verify and store",
+        "text": "The platform checks every reading against its registered meter and gateway, then stores it and rolls it up."
+      },
+      {
+        "title": "Act",
+        "text": "Staff, energy providers and customers see live data, manage prepaid credit and send commands back to the meters."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Have a similar challenge?",
+    "title": "Need a platform for your *devices*?",
+    "text": "We build the software that connects hardware to the people who run it. Tell us about your devices and what you need to see."
+  },
+  "seo": {
+    "title": "Switch M3TERS — Smart-Meter Platform for Switch Electric | Eneon Technologies",
+    "description": "",
+    "image": "/images/projects/switch-meters/social.jpg"
+  }
+}

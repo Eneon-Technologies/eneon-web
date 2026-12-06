@@ -206,7 +206,8 @@ for (const route of routes) {
     project: route.project,
     seo: route.seo,
     canonical: route.path ? `${SITE_URL}${route.path}` : '',
-    socialImage: route.seo.image || DEFAULT_SOCIAL_IMAGE,
+    // Link previews need a full address: site paths (/images/…) become https://…/images/….
+    socialImage: route.seo.image ? route.seo.image.replace(/^\/(?!\/)/, `${SITE_URL}/`) : DEFAULT_SOCIAL_IMAGE,
     socialImageAlt: route.seo.image ? route.seo.imageAlt : DEFAULT_SOCIAL_ALT
   });
   if (route.id) html = html.replace(`id="page-${route.page}"`, `id="page-${route.id}"`);
