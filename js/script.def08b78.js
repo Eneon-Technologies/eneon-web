@@ -10,8 +10,9 @@
     const isDark = theme === "dark";
     themeToggle?.setAttribute("aria-pressed", String(isDark));
     themeToggle?.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#060d1f" : "#ffffff");
   };
-  applyTheme(root.dataset.theme || "dark");
+  applyTheme(root.dataset.theme || "light");
   themeToggle?.addEventListener("click", () => {
     const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
     applyTheme(nextTheme);
